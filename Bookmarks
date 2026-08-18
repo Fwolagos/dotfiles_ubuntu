@@ -1,0 +1,785 @@
+{
+   "checksum": "2e677c69a9c0042bf26097dd7c14665e",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13297998138000000",
+            "date_last_used": "13431494776445815",
+            "guid": "f0749088-ac19-4ae7-b9d5-787cbc523c13",
+            "id": "5",
+            "name": "YouTube",
+            "type": "url",
+            "url": "https://www.youtube.com/?hl=ES"
+         }, {
+            "date_added": "13370812536000000",
+            "date_last_used": "13430075091697569",
+            "guid": "0d45bab9-69fd-4165-83dd-02cbbcdd5411",
+            "id": "6",
+            "name": "DeepL Translate ",
+            "type": "url",
+            "url": "https://www.deepl.com/es/translator"
+         }, {
+            "date_added": "13329348212000000",
+            "date_last_used": "13430870811818110",
+            "guid": "95e91717-5c91-487b-935d-a05a78d1ec46",
+            "id": "7",
+            "name": "chatgpt",
+            "type": "url",
+            "url": "https://chat.openai.com/"
+         }, {
+            "date_added": "13349749062000000",
+            "date_last_used": "0",
+            "guid": "0d4e7b05-bad6-48ce-a9f8-7822fc12bfa1",
+            "id": "8",
+            "name": "GitHub",
+            "type": "url",
+            "url": "https://github.com/"
+         }, {
+            "date_added": "13374083681000000",
+            "date_last_used": "13431484281643893",
+            "guid": "24171c8d-306a-4f62-a124-2a55bfb5e327",
+            "id": "10",
+            "name": "Google",
+            "type": "url",
+            "url": "https://www.google.com/?hl=es"
+         }, {
+            "children": [ {
+               "children": [ {
+                  "date_added": "13385981629000000",
+                  "date_last_used": "0",
+                  "guid": "790c0f3e-8088-4061-8801-b16484499466",
+                  "id": "13",
+                  "name": "Notion",
+                  "type": "url",
+                  "url": "https://calendar.notion.so/event/MWIxY2I0YjAwOWYxODAzMDhjNjlkMzk2OWNkNmJmZWMvMWIxY2I0YjAtMDlmMS04MDUzLWJjY2MtMDAwYzA2Mzc5Y2JmLzQ0OWZmZDY5LWQ0MDItNDk2ZS05MWYxLWJhNmJiYWExNzhkMg=="
+               }, {
+                  "date_added": "13385964692000000",
+                  "date_last_used": "0",
+                  "guid": "fd83760b-8055-40c5-8c9a-b8cd49119436",
+                  "id": "14",
+                  "name": "Notion WorkSpace ",
+                  "type": "url",
+                  "url": "https://www.notion.so/55fe7194f1434de2a8aa0dc2cd65d1b5"
+               }, {
+                  "date_added": "13350704079000000",
+                  "date_last_used": "0",
+                  "guid": "fbcb1a8f-3298-4353-9792-c1ff73d3bd6f",
+                  "id": "15",
+                  "name": "Departamento de Registro",
+                  "type": "url",
+                  "url": "https://www.registro.una.ac.cr/"
+               }, {
+                  "date_added": "13350704112000000",
+                  "date_last_used": "13430077755198338",
+                  "guid": "07a687b2-210f-4368-8701-5e5955ad279a",
+                  "id": "16",
+                  "name": "Correo",
+                  "type": "url",
+                  "url": "https://correo.una.ac.cr/simplesaml/module.php/core/loginuserpass.php?AuthState=_8f42d741f6df9cca73ad8ab62d9c966435abc89d45%3Ahttps%3A%2F%2Fcorreo.una.ac.cr%2Fsimplesaml%2Fsaml2%2Fidp%2FSSOService.php%3Fspentityid%3Dgoogle.com%26cookieTime%3D1706230510%26RelayState%3Dhttps%253A%252F%252Fwww.google.com%252Fa%252Fest.una.ac.cr%252FServiceLogin%253Fservice%253Dmail%2526passive%253Dtrue%2526rm%253Dfalse%2526continue%253Dhttps%25253A%25252F%25252Fmail.google.com%25252Fmail%25252F%2526ss%253D1%2526ltmpl%253Ddefault%2526ltmplcache%253D2%2526emr%253D1%2526osid%253D1"
+               }, {
+                  "date_added": "13350704140000000",
+                  "date_last_used": "0",
+                  "guid": "fcdc25fe-de39-4f17-be02-6f33a2159c5a",
+                  "id": "17",
+                  "name": "SIBEUNA",
+                  "type": "url",
+                  "url": "https://www.sibeuna.una.ac.cr/sibeuna-web/becas.jsf?grp=Registro%20de%20Cuenta"
+               }, {
+                  "date_added": "13351203713000000",
+                  "date_last_used": "0",
+                  "guid": "c981261e-a689-4bee-adf0-022145021ec2",
+                  "id": "18",
+                  "name": "Página Principal | LaUNATePrepara",
+                  "type": "url",
+                  "url": "https://www.launateprepara.una.ac.cr/"
+               }, {
+                  "date_added": "13353123486000000",
+                  "date_last_used": "0",
+                  "guid": "6b5dd3e2-22dc-4812-8c53-7b4b6d605ec1",
+                  "id": "19",
+                  "name": "Entrar al sitio | AVI",
+                  "type": "url",
+                  "url": "https://aulavirtual.una.ac.cr/"
+               }, {
+                  "date_added": "13360989214000000",
+                  "date_last_used": "0",
+                  "guid": "645b6759-962c-46ce-bf76-1399f2d59320",
+                  "id": "20",
+                  "name": "Log in | Live Worksheets",
+                  "type": "url",
+                  "url": "https://www.liveworksheets.com/user/login"
+               }, {
+                  "date_added": "13337193653000000",
+                  "date_last_used": "13429682315345327",
+                  "guid": "8db2e9bf-3493-4b6e-8e0b-58aca90c7180",
+                  "id": "21",
+                  "name": "Home | Microsoft 365",
+                  "type": "url",
+                  "url": "https://www.office.com/?auth=2"
+               }, {
+                  "date_added": "13362109795000000",
+                  "date_last_used": "0",
+                  "guid": "3af7097c-a2af-4900-bd8c-d1000d47390f",
+                  "id": "22",
+                  "name": "scribbr.es/citar/generador/folders/36ArRbEwoUZ80lJ27jb068/lists/xLqgol4tXSqWUTxV7NjZ9/",
+                  "type": "url",
+                  "url": "https://www.scribbr.es/citar/generador/folders/36ArRbEwoUZ80lJ27jb068/lists/xLqgol4tXSqWUTxV7NjZ9/"
+               }, {
+                  "date_added": "13369858941000000",
+                  "date_last_used": "0",
+                  "guid": "d3c45b64-a7db-4185-b3cd-fe6d2fefa5fd",
+                  "id": "23",
+                  "name": "Boards - iDroo",
+                  "type": "url",
+                  "url": "https://app.idroo.com/dashboard/boards/all"
+               }, {
+                  "date_added": "13387404061000000",
+                  "date_last_used": "0",
+                  "guid": "bc669e05-9382-4dc1-97d9-827d1c4cd3ac",
+                  "id": "24",
+                  "name": "Tinkercad",
+                  "type": "url",
+                  "url": "https://www.tinkercad.com/dashboard"
+               }, {
+                  "children": [ {
+                     "date_added": "13404961969000000",
+                     "date_last_used": "0",
+                     "guid": "5a54acbb-b963-45fe-929c-ae670141ab47",
+                     "id": "26",
+                     "name": "Split image online",
+                     "type": "url",
+                     "url": "https://pinetools.com/split-image"
+                  } ],
+                  "date_added": "13428700967404685",
+                  "date_last_used": "0",
+                  "date_modified": "0",
+                  "guid": "a418bcb7-b8e4-4708-b812-cd2ba3d5ae43",
+                  "id": "25",
+                  "name": "Paginas ultiles progra",
+                  "type": "folder"
+               } ],
+               "date_added": "13428700967403844",
+               "date_last_used": "0",
+               "date_modified": "0",
+               "guid": "235fdcec-9c2f-40bc-963d-9f420aa854db",
+               "id": "12",
+               "name": "Universidad Nacional",
+               "type": "folder"
+            }, {
+               "children": [ {
+                  "date_added": "13351795270000000",
+                  "date_last_used": "0",
+                  "guid": "e703ddff-a673-408a-8d2a-02fd1042328c",
+                  "id": "28",
+                  "name": "Facebook",
+                  "type": "url",
+                  "url": "https://www.facebook.com/"
+               }, {
+                  "date_added": "13351795345000000",
+                  "date_last_used": "0",
+                  "guid": "80dbc004-46cf-46aa-bef5-0d6f5a2a2098",
+                  "id": "29",
+                  "name": "Telegram Web",
+                  "type": "url",
+                  "url": "https://web.telegram.org/k/"
+               }, {
+                  "date_added": "13351795360000000",
+                  "date_last_used": "0",
+                  "guid": "a0862fef-7cab-4b4b-af0f-0c5e530c2ebe",
+                  "id": "30",
+                  "name": "(44) Pinterest",
+                  "type": "url",
+                  "url": "https://www.pinterest.es/search/pins/?q=Inspiracion&rs=typed"
+               }, {
+                  "date_added": "13351795371000000",
+                  "date_last_used": "0",
+                  "guid": "01a85422-ea2a-4a32-81c8-b0a316085acf",
+                  "id": "31",
+                  "name": "Instagram",
+                  "type": "url",
+                  "url": "https://www.instagram.com/"
+               }, {
+                  "date_added": "13341593278000000",
+                  "date_last_used": "0",
+                  "guid": "278db095-84a2-4c77-9b27-da6b66bf2012",
+                  "id": "32",
+                  "name": "WhatsApp",
+                  "type": "url",
+                  "url": "https://web.whatsapp.com/"
+               }, {
+                  "date_added": "13377402586000000",
+                  "date_last_used": "0",
+                  "guid": "01b3348b-d362-453b-a19f-ae55995ee1b7",
+                  "id": "33",
+                  "name": "• Discord | Amigos",
+                  "type": "url",
+                  "url": "https://discord.com/channels/@me"
+               }, {
+                  "date_added": "13367191341000000",
+                  "date_last_used": "0",
+                  "guid": "4ccf8b70-a296-4c78-8fd0-f1d9f663fc13",
+                  "id": "34",
+                  "name": "Reddit ",
+                  "type": "url",
+                  "url": "https://www.reddit.com/"
+               }, {
+                  "date_added": "13389239813000000",
+                  "date_last_used": "0",
+                  "guid": "2650b051-29ce-4977-8c91-6153bd6527a0",
+                  "id": "35",
+                  "name": "Spotify ",
+                  "type": "url",
+                  "url": "https://open.spotify.com/"
+               }, {
+                  "date_added": "13391025450000000",
+                  "date_last_used": "0",
+                  "guid": "c98f010a-7b97-48f5-8ffe-5bf94b7a67ec",
+                  "id": "36",
+                  "name": "Twiter",
+                  "type": "url",
+                  "url": "https://x.com/home"
+               }, {
+                  "date_added": "13391895432000000",
+                  "date_last_used": "0",
+                  "guid": "a006cb84-1ed3-433a-98e1-df64b97f3cbd",
+                  "id": "37",
+                  "name": "edus",
+                  "type": "url",
+                  "url": "https://edus.ccss.sa.cr/CitasWebPF/faces/xhtml/comun/Inicio.xhtml"
+               } ],
+               "date_added": "13428700967404759",
+               "date_last_used": "0",
+               "date_modified": "0",
+               "guid": "c1e3d50c-95db-45cd-8712-1341eca45ab7",
+               "id": "27",
+               "name": "Redes Sociales",
+               "type": "folder"
+            }, {
+               "children": [ {
+                  "date_added": "13385871772000000",
+                  "date_last_used": "0",
+                  "guid": "f4268531-f66a-405c-aa4f-c224ed5a7ae2",
+                  "id": "39",
+                  "name": "PayPal",
+                  "type": "url",
+                  "url": "https://www.paypal.com/myaccount/summary"
+               }, {
+                  "date_added": "13351225008000000",
+                  "date_last_used": "13430004878717129",
+                  "guid": "c1e19dc7-8299-4908-bd96-1070c26eede5",
+                  "id": "40",
+                  "name": "BN",
+                  "type": "url",
+                  "url": "https://auth.bncr.fi.cr/adfs/ls?version=1.0&action=signin&realm=urn%3AAppProxy%3Acom&appRealm=37d0e840-bdc3-e911-90f3-005056b6cfbb&returnUrl=https%3A%2F%2Fbncr.bnonline.fi.cr%2FBNCR.InternetBanking.Web&client-request-id=CE2EA447-43A2-0002-A9B1-41CFA243DA01"
+               }, {
+                  "date_added": "13351226110000000",
+                  "date_last_used": "0",
+                  "guid": "e9757cdb-f302-44f5-a810-15c75427d852",
+                  "id": "41",
+                  "name": "BCR",
+                  "type": "url",
+                  "url": "https://www.personas.bancobcr.com/plantilla/index.asp"
+               } ],
+               "date_added": "13428700967405243",
+               "date_last_used": "0",
+               "date_modified": "0",
+               "guid": "a27fcb06-433a-46dd-a020-351d917af02e",
+               "id": "38",
+               "name": "Bancos",
+               "type": "folder"
+            }, {
+               "children": [ {
+                  "date_added": "13387385433000000",
+                  "date_last_used": "0",
+                  "guid": "4a9a58a0-460f-4325-9650-c90040f7d865",
+                  "id": "43",
+                  "name": "1. Programación II - OneDrive",
+                  "type": "url",
+                  "url": "https://unaaccr-my.sharepoint.com/personal/hairol_romero_sandi_una_ac_cr/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fhairol%5Fromero%5Fsandi%5Funa%5Fac%5Fcr%2FDocuments%2FUNA%2F2025%2F0%2E%20Estudiantes%2F1%2E%20Programaci%C3%B3n%20II&ga=1"
+               }, {
+                  "date_added": "13398522808000000",
+                  "date_last_used": "0",
+                  "guid": "01c3068e-cfe1-409e-97b6-baa1b4992b4b",
+                  "id": "44",
+                  "name": "NextCloud",
+                  "type": "url",
+                  "url": "http://192.168.1.253/index.php/apps/files/files"
+               }, {
+                  "date_added": "13385613758000000",
+                  "date_last_used": "0",
+                  "guid": "4f985b05-7d8d-4c07-95ce-6d0b0ddf9913",
+                  "id": "45",
+                  "name": "Calculadora de Matrices",
+                  "type": "url",
+                  "url": "https://matrixcalc.org/es/"
+               }, {
+                  "date_added": "13383002196000000",
+                  "date_last_used": "0",
+                  "guid": "25ff4778-8ae6-4ed1-89aa-9b0d6e733929",
+                  "id": "46",
+                  "name": "DeepSeek - Into the Unknown",
+                  "type": "url",
+                  "url": "https://chat.deepseek.com/a/chat/s/1efc7feb-9a24-4904-af78-ed31158d67b7"
+               }, {
+                  "date_added": "13278122472000000",
+                  "date_last_used": "0",
+                  "guid": "c1a7c0b6-3f26-4d40-8fa5-86b94a65a67a",
+                  "id": "47",
+                  "name": "Pocket",
+                  "type": "url",
+                  "url": "https://getpocket.com/my-list"
+               }, {
+                  "date_added": "13355874433000000",
+                  "date_last_used": "0",
+                  "guid": "3072eeae-5c7c-4668-ad93-1c9ee70e343d",
+                  "id": "48",
+                  "name": "W3Schools Online Web Tutorials",
+                  "type": "url",
+                  "url": "https://www.w3schools.com/"
+               }, {
+                  "date_added": "13349752676000000",
+                  "date_last_used": "0",
+                  "guid": "7d3c44c8-a91b-4937-8a30-38851bf21ee0",
+                  "id": "49",
+                  "name": "Editor.md - Open source online Markdown editor.",
+                  "type": "url",
+                  "url": "https://pandao.github.io/editor.md/en.html"
+               }, {
+                  "date_added": "13331396894000000",
+                  "date_last_used": "0",
+                  "guid": "633d30bf-5339-4541-91c0-05f857404426",
+                  "id": "50",
+                  "name": "Forefront Chat",
+                  "type": "url",
+                  "url": "https://chat.forefront.ai/"
+               }, {
+                  "date_added": "13331050315000000",
+                  "date_last_used": "0",
+                  "guid": "f518503a-ffaa-4b2f-a1f0-00d772a3aec7",
+                  "id": "51",
+                  "name": "Introduction to Networks -Introducción",
+                  "type": "url",
+                  "url": "https://contenthub.netacad.com/itn-dl/1.0.2"
+               }, {
+                  "date_added": "13354672779000000",
+                  "date_last_used": "0",
+                  "guid": "9553b7e4-6c10-45ec-8135-798d0356836d",
+                  "id": "52",
+                  "name": "Conversor de base",
+                  "type": "url",
+                  "url": "https://wims.univ-cotedazur.fr/wims/wims.cgi"
+               }, {
+                  "date_added": "13366222386000000",
+                  "date_last_used": "0",
+                  "guid": "13b81d9d-c9d1-4714-87d8-efc62443eed4",
+                  "id": "53",
+                  "name": "Python 3 para impacientes: Python",
+                  "type": "url",
+                  "url": "https://python-para-impacientes.blogspot.com/p/indice.html"
+               }, {
+                  "date_added": "13366310776000000",
+                  "date_last_used": "0",
+                  "guid": "b00d68ba-aa54-4aff-822b-6c4e7c8b38cf",
+                  "id": "54",
+                  "name": "Guía de buenas prácticas C++ para el curso.",
+                  "type": "url",
+                  "url": "https://northern-package-9d3.notion.site/Gu-a-de-buenas-pr-cticas-C-para-el-curso-bd54da7483b541de94087a3741a29358"
+               }, {
+                  "date_added": "13367358560000000",
+                  "date_last_used": "0",
+                  "guid": "d5c68b2e-b843-499b-ba68-0139cc5e7321",
+                  "id": "55",
+                  "name": "GDB online Debugger | Compiler - Code, Compile, Run, Debug online C, C++",
+                  "type": "url",
+                  "url": "https://www.onlinegdb.com/"
+               }, {
+                  "date_added": "13368570982000000",
+                  "date_last_used": "0",
+                  "guid": "7d8b91f9-a42b-472f-9322-33ef30d1ec10",
+                  "id": "56",
+                  "name": "c++",
+                  "type": "url",
+                  "url": "https://cplusplus.com/"
+               }, {
+                  "date_added": "13369111267000000",
+                  "date_last_used": "0",
+                  "guid": "4157f305-815d-41cf-8542-f55acaed47b5",
+                  "id": "57",
+                  "name": "Doxygen homepage",
+                  "type": "url",
+                  "url": "https://www.doxygen.nl/"
+               }, {
+                  "date_added": "13370415215000000",
+                  "date_last_used": "0",
+                  "guid": "97e35439-5f6e-401e-ba73-61e365201945",
+                  "id": "58",
+                  "name": "Online Java Compiler - Programiz",
+                  "type": "url",
+                  "url": "https://www.programiz.com/java-programming/online-compiler/"
+               }, {
+                  "date_added": "13370631005000000",
+                  "date_last_used": "0",
+                  "guid": "feaf7976-5f12-4bd8-b5ea-7628a834e620",
+                  "id": "59",
+                  "name": "Flowchart Maker & Online Diagram Software",
+                  "type": "url",
+                  "url": "https://app.diagrams.net/"
+               }, {
+                  "date_added": "13373344442000000",
+                  "date_last_used": "0",
+                  "guid": "2e8fe075-2564-48e8-b0c5-b431e167f435",
+                  "id": "60",
+                  "name": "Class List (SFML / Learn / 2.6.1 Documentation)",
+                  "type": "url",
+                  "url": "https://www.sfml-dev.org/documentation/2.6.1/annotated.php"
+               }, {
+                  "children": [ {
+                     "date_added": "13382642841000000",
+                     "date_last_used": "0",
+                     "guid": "b786d9db-7dcd-4985-b505-cb37aa44b8cf",
+                     "id": "62",
+                     "name": "Instalar Escritorio Remoto XRDP en Ubuntu 24.04",
+                     "type": "url",
+                     "url": "https://tecnosender.com/instalar-escritorio-remoto-xrdp-en-ubuntu-23-10/"
+                  } ],
+                  "date_added": "13428700967406579",
+                  "date_last_used": "0",
+                  "date_modified": "0",
+                  "guid": "6c34942e-3485-4def-b04d-5f937f456f17",
+                  "id": "61",
+                  "name": "Linux",
+                  "type": "folder"
+               }, {
+                  "date_added": "13386983192000000",
+                  "date_last_used": "0",
+                  "guid": "f2f40cab-8d08-496c-a421-cccfee716e62",
+                  "id": "63",
+                  "name": "Documentacion java FX",
+                  "type": "url",
+                  "url": "https://docs.oracle.com/javase/8/javase-clienttechnologies.htm"
+               }, {
+                  "date_added": "13404426510000000",
+                  "date_last_used": "0",
+                  "guid": "0432b20f-8133-4990-b7f8-ba2310938e78",
+                  "id": "64",
+                  "name": "Netdata Console",
+                  "type": "url",
+                  "url": "https://app.netdata.cloud/spaces/aantonypv-space/rooms/all-nodes/nodes?utm_source=website&utm_content=top_navigation_sign_in&cloudRoute=/&oauth=google&#%23metrics_correlation=false&after=1759951953000&before=1759952853000&expires_at=2026-01-06T19%3A45%3A06.377313879Z&modal=&modalTab=&offset=-6&timezoneName=Central%20America&utc=America%2FCosta_Rica&metrics_correlation=false&_o=tVhtc9o4EP4vzOSbPZPQtBC-CVsQNbbkk22azM2NxhCnpUNwDpv2cp3-91sZvwBak8w1_QBja1f7vo-0_tFbfEk2BU8eU_tbsuqNeo_peqtutvN0s06LNLfPVb6dm4vecr39RznZuthkKzXdZNunXClnKkUcKPuiZ_XydJUuivR-sraTzaY3-rOXP-dF-nhvf822m3WyGo1G572_Wkae3afsPq-5-4vhPD2_HNrJ_N2VfXnx4dJOFhdX9vD9u4fB4nLYv5gP9XalVtnnXOUgdAGmVbuT1UoTF9kqXP67XH-2s_nX3ujHT6sHQvvp-cOV3b9M-vblIBnYV2kytBfvk2SeDvrD94MPNmLqZLkq0k1uY_pKdb8u-u9tunmu8vAL4sK0KMDl3D7yvnc2GJ8N3DeSvH1cz5b5cr5cLYvnPQX9frF8TPMieXyC57N3pNhs07O-Ay-b7Lt4KpbZOt9RHpJVXpHUtQgjTnx6vIe76qOIJSeeCqRwaBgec_iwRqbGxkAyIVl0Z6gK70JPTNWEOMzD6FRKLozVPTsmzKu0mVKZS3nEJoxKgyPmLDIXQyoVSqncAolmsMZCRCgBrIio7yrxiWu5GAu2KMYfqRO9YnfFiAqedvNjJOWQQNHJBOhsZsZTkdhlkYKYMn7Ckhe4VAg5c6iSlHgR86nSf2FE_MBgZTyiEorCNMVl4Y0iM8I8MkYyr26o5NRTYTzeBRCJuUtnOrptgR8EQvjmnlLpDaWBmkhKofZphNRqXZKoYF1W4HkYe2Z1OcKlahJz_dxRQ2hVhpSglfdRjFV0F5hGNJGHSkeU-cS5Zhyt8ibiLzkfkOi6e7fpeiwlNKk2yKBF12Cve7K1Qo8hNbJLMfw4BNag6n7tDsJhqk0gEFxEgjMH3-2TW03oChLjM-GQiAmOehVJwsNASDPTHvOR_O8Fr0sj1zUXERlVSL2vTsaAjhCH0BFIrdTd2nrc3a4V3r7IECBeTz02Vq7wCeMm-t9C04DEKEbM36FNCMgM8UTMpx7A0C00NGDJrRm8poZ29yS8KUGEGZnSKk1G0MN30S2NstMVUKa5K5Vo9HbQgZ2BGgSQDYf42akrjKD3fLRKK4SF9sJ6z6e-kHcqoOTGoFU70c6JMOeCGJj1ucuxLdrDDkQtE6fG4INpRYfhVYlK8gkJsu8TjoSC3iIB2EFAV2DCT3DSotHRt48wgDMPDxDcebR9u67EqMSjsu4WJTzT3IYHzEbl76j6qDHbDcihBAzohKhmP0QrEBxwqQvQIzLt3o0eng11RryYdjnHmetBg0EE-KkIMT5Bb5Q7qhvLsj27OSR1WMAw_2ob0GNnP75_gBNIvbcJmmlYP8UBmAwX2wpJGtztrJzKc1SgpGBOeCKhZc5ZF2a1bNiNA6i-cGMEnw5z2hnLTvjWhVK2y4lK9Eg9oRy7DDUMmIKj-F4l8wk7UasdJ1NLjwE35AG6vn7ie1jbx1M7OrT__wGykX8w7L9u1n8DrZNkkRa10mbktOpR0ToaDa1yFKxX29HO0nhlNaOb1Y5qVj2aWeYwZZV_XaNWTSgZYV6q3_Xj4ahkHQ09NefRqjGWgBg4VErbqzPMaqaA1tzSob1reUspL77gxN5F12rB2Tq828G2w8tQK2d3-al0wzUCKPXJb-lzwjo4dvTbEci3S2X29iGwJWloaEiNDU0H74nVHdu-7hoMiu0pW64Lto7gY4YNT73R-SsL0P6Nn9Q23_R3oiJbhGmyWXxpvxWty36Ksmm2r9RbfksbZW_ZZFpdPlum38unt1D88z8&modalParams=&force_play=false"
+               }, {
+                  "date_added": "13406841389000000",
+                  "date_last_used": "0",
+                  "guid": "d0d16b24-dc8d-4ee5-9409-3214579a7752",
+                  "id": "65",
+                  "name": "Perplexity",
+                  "type": "url",
+                  "url": "https://www.perplexity.ai/"
+               }, {
+                  "date_added": "13406870058000000",
+                  "date_last_used": "0",
+                  "guid": "4e9162f8-0f0b-4177-ae85-5efe7122c551",
+                  "id": "66",
+                  "name": "Morado Crema Ilustrado Tecnología Ventas Presentación - Presentación",
+                  "type": "url",
+                  "url": "https://www.canva.com/design/DAG34S_hu5o/bVHhGPMxXgvBdHyrJwK63A/edit?ui=eyJBIjp7fX0"
+               } ],
+               "date_added": "13428700967405487",
+               "date_last_used": "0",
+               "date_modified": "0",
+               "guid": "17635401-71af-4592-bb19-4f0b3aa010e3",
+               "id": "42",
+               "name": "Programacion",
+               "type": "folder"
+            }, {
+               "children": [ {
+                  "date_added": "13361133915000000",
+                  "date_last_used": "0",
+                  "guid": "1ccf2274-9184-40df-9d3b-42bcac6b1751",
+                  "id": "68",
+                  "name": "Discord ",
+                  "type": "url",
+                  "url": "https://discord.com/channels/@me/1236459936649838742"
+               }, {
+                  "date_added": "13282076813000000",
+                  "date_last_used": "0",
+                  "guid": "411c8ffa-9e2e-4ce3-8306-f957ae745726",
+                  "id": "69",
+                  "name": "Servidor | Aternos | Servidor de Minecraft gratuito",
+                  "type": "url",
+                  "url": "https://aternos.org/server/"
+               }, {
+                  "date_added": "13368726474000000",
+                  "date_last_used": "0",
+                  "guid": "f04a8b05-8dc8-4466-a129-17a54080426e",
+                  "id": "70",
+                  "name": "Download server for Minecraft | Minecraft",
+                  "type": "url",
+                  "url": "https://www.minecraft.net/es-es/download/server"
+               }, {
+                  "date_added": "13390877672000000",
+                  "date_last_used": "0",
+                  "guid": "a29ca5ce-b292-4b33-ba4e-e55af05f1153",
+                  "id": "71",
+                  "name": "ZeroTier",
+                  "type": "url",
+                  "url": "https://my.zerotier.com/network/d3ecf5726d2b342f"
+               }, {
+                  "date_added": "13399003361000000",
+                  "date_last_used": "0",
+                  "guid": "e6ba507d-e411-4a20-b5f8-bb20298e8549",
+                  "id": "72",
+                  "name": "Bienvenidos a Steam",
+                  "type": "url",
+                  "url": "https://store.steampowered.com/"
+               } ],
+               "date_added": "13428700967407140",
+               "date_last_used": "0",
+               "date_modified": "0",
+               "guid": "289c7f19-9827-423a-b94a-01b3b34e88a1",
+               "id": "67",
+               "name": "Games",
+               "type": "folder"
+            }, {
+               "children": [ {
+                  "date_added": "13374204035000000",
+                  "date_last_used": "0",
+                  "guid": "85e9b593-e40b-42f1-b042-5a2bf886bfb7",
+                  "id": "74",
+                  "name": "Cmap Cloud",
+                  "type": "url",
+                  "url": "https://cmapcloud.ihmc.us/index.html"
+               }, {
+                  "date_added": "13342208111000000",
+                  "date_last_used": "0",
+                  "guid": "c3bda9a2-ff24-492f-8358-ed080886afe0",
+                  "id": "75",
+                  "name": "Canva",
+                  "type": "url",
+                  "url": "https://www.canva.com/"
+               }, {
+                  "date_added": "13299568691000000",
+                  "date_last_used": "0",
+                  "guid": "183da0ce-d466-4559-91a1-efb1673b6c16",
+                  "id": "76",
+                  "name": "TTSReader | Lector de textos con voz . Online. Preciso. Gratis.",
+                  "type": "url",
+                  "url": "https://ttsreader.com/es/"
+               }, {
+                  "date_added": "13299678735000000",
+                  "date_last_used": "0",
+                  "guid": "45695997-6389-4c16-b998-1d52a0036d5a",
+                  "id": "77",
+                  "name": "Desygner | Untitled Design",
+                  "type": "url",
+                  "url": "https://desygner.com/editor/?id=KCVmVkYEch7&referrer=create%2Fdesigns#"
+               }, {
+                  "date_added": "13299677267000000",
+                  "date_last_used": "0",
+                  "guid": "d712642f-d4ed-4c6b-af54-ef9d4fa028cc",
+                  "id": "78",
+                  "name": "Descargar archivo | iLoveIMG",
+                  "type": "url",
+                  "url": "https://www.iloveimg.com/es/descarga/kh6mmt58c94rxwmtw3yx1x7v1bs985A8bnxl1tszr291tA2A70zj2ryjl28cvjh8fhltqfyr2yy8chw546fvvvnf4q50dvyqhx4hymcxtydgr38y75nn4Ab53lb6z4yfdsm41y5j3yvz0Ar4j0mcbzl9l6mgl16qAgp2tks56n31xk73gd41/8"
+               }, {
+                  "date_added": "13368688253000000",
+                  "date_last_used": "0",
+                  "guid": "ac44095a-39a2-4b2f-a355-98d6e4b3fd5a",
+                  "id": "79",
+                  "name": "6020+ Live Wallpapers 4K - Free Animated Wallpapers for PC",
+                  "type": "url",
+                  "url": "https://motionbgs.com/"
+               } ],
+               "date_added": "13428700967407413",
+               "date_last_used": "0",
+               "date_modified": "0",
+               "guid": "a6be673a-1345-47dc-b2ef-196ed873998d",
+               "id": "73",
+               "name": "Diseño y edicion",
+               "type": "folder"
+            }, {
+               "children": [ {
+                  "date_added": "13421108267000000",
+                  "date_last_used": "13431486207775563",
+                  "guid": "abba80e8-5c74-432f-8903-1a9cc6abbe74",
+                  "id": "81",
+                  "name": "Y2Mate - Free YouTube to MP3 Converter",
+                  "type": "url",
+                  "url": "https://v1.y2mate.sc/"
+               }, {
+                  "date_added": "13423769732000000",
+                  "date_last_used": "0",
+                  "guid": "6389cc04-8ba8-49d8-9bb5-1d49e1878c3b",
+                  "id": "82",
+                  "name": "Clideo — Herramientas de vídeo en línea",
+                  "type": "url",
+                  "url": "https://clideo.com/es"
+               }, {
+                  "date_added": "13424480480000000",
+                  "date_last_used": "0",
+                  "guid": "be13c5b1-b39d-4c25-970f-200e913474b3",
+                  "id": "83",
+                  "name": "Office 365",
+                  "type": "url",
+                  "url": "https://m365.cloud.microsoft/search?auth=1&origindomain=Office&client-request-id=2dc6bfb5-8fbc-4cc2-92cd-886124ed1d09&from=NoAccountOnStart"
+               }, {
+                  "date_added": "13424825892000000",
+                  "date_last_used": "0",
+                  "guid": "4a65bc20-8fe7-404a-99a8-2849e7ae0824",
+                  "id": "84",
+                  "name": "Integration Notion | Make",
+                  "type": "url",
+                  "url": "https://us2.make.com/2381780/scenarios/5258919/edit"
+               }, {
+                  "date_added": "13425602721000000",
+                  "date_last_used": "0",
+                  "guid": "d4df5b1a-39ba-4c22-973f-70ed828eb654",
+                  "id": "85",
+                  "name": "Ver Anime Online HD - AnimeFLV",
+                  "type": "url",
+                  "url": "https://www4.animeflv.net/"
+               }, {
+                  "date_added": "13425699664000000",
+                  "date_last_used": "0",
+                  "guid": "483d6390-7bcf-40cb-8a9b-52787b425198",
+                  "id": "86",
+                  "name": "notion-sdk-py",
+                  "type": "url",
+                  "url": "https://ramnes.github.io/notion-sdk-py/latest/?utm_source=chatgpt.com"
+               }, {
+                  "date_added": "13426302540000000",
+                  "date_last_used": "13431481999908325",
+                  "guid": "b75f44eb-8723-49d5-b320-bc9abef5f222",
+                  "id": "87",
+                  "name": "Crunchyroll: Ve animes populares, juega a juegos y compra online",
+                  "type": "url",
+                  "url": "https://www.crunchyroll.com/es-es/discover"
+               } ],
+               "date_added": "13428700967407848",
+               "date_last_used": "0",
+               "date_modified": "0",
+               "guid": "597ab5c8-d841-400c-b8da-a3e7c36eb989",
+               "id": "80",
+               "name": "Web Online",
+               "type": "folder"
+            }, {
+               "date_added": "13366062309000000",
+               "date_last_used": "0",
+               "guid": "79fd0013-9dad-49ec-a07f-b6d2162905d1",
+               "id": "88",
+               "name": "Wallpaperflare - Beautiful HD wallpapers free download",
+               "type": "url",
+               "url": "https://www.wallpaperflare.com/"
+            }, {
+               "date_added": "13365664666000000",
+               "date_last_used": "0",
+               "guid": "c3e56cbf-4816-4235-8e54-d186a0845433",
+               "id": "89",
+               "name": "MagisTV Online Gratis 2024 Web - Ver películas, series y Animación",
+               "type": "url",
+               "url": "https://magistv.cc/"
+            }, {
+               "date_added": "13360217090000000",
+               "date_last_used": "0",
+               "guid": "9854064c-c8af-4fd6-87aa-b8be04eb821f",
+               "id": "90",
+               "name": "Cuentos para Dormir【Con AUDIO】| Árbol ABC",
+               "type": "url",
+               "url": "https://arbolabc.com/cuentos-para-dormir"
+            }, {
+               "date_added": "13348736180000000",
+               "date_last_used": "0",
+               "guid": "12cbf1aa-4b64-4d77-b264-2ac41ebac3a9",
+               "id": "91",
+               "name": "Manga",
+               "type": "url",
+               "url": "https://cyclingte.com/news/dfca8c18103fe879cfa474b3b74e24ca/cascade"
+            }, {
+               "date_added": "13343943446000000",
+               "date_last_used": "0",
+               "guid": "6081fbf8-0439-4111-860b-5575cd97beb8",
+               "id": "92",
+               "name": "Inicio - ANE",
+               "type": "url",
+               "url": "https://www.ane.cr/"
+            }, {
+               "date_added": "13390412696000000",
+               "date_last_used": "0",
+               "guid": "313699d7-0af9-4e0f-aef9-448e632835db",
+               "id": "93",
+               "name": "Browser Extension Getting Started | Bitwarden",
+               "type": "url",
+               "url": "https://bitwarden.com/browser-start/"
+            }, {
+               "date_added": "13395550186000000",
+               "date_last_used": "0",
+               "guid": "9204975c-b33a-4f20-b1d2-ca2a5482592c",
+               "id": "94",
+               "name": "Optimización de Ubuntu",
+               "type": "url",
+               "url": "https://chatgpt.com/c/685f4a89-258c-8003-ad39-8cc4bf2dee99"
+            }, {
+               "date_added": "13420007788000000",
+               "date_last_used": "13429065709690228",
+               "guid": "b3e9f0aa-c489-4d3f-83c9-9f4a8a3c027d",
+               "id": "95",
+               "name": "Libro del Conductor para Moto - Educación Vial",
+               "type": "url",
+               "url": "https://practicatest.cr/manual-del-conductor-moto/libro-completo"
+            }, {
+               "date_added": "13423640779000000",
+               "date_last_used": "0",
+               "guid": "16606097-92b3-4bab-bed3-3b02e90cb5fc",
+               "id": "96",
+               "name": "BLOG DE MÚSICA : FLAUTA: La Primavera. A.Vivaldi",
+               "type": "url",
+               "url": "https://blocdemusicaelcasal.blogspot.com/2016/04/blog-post.html"
+            }, {
+               "date_added": "13429157730428623",
+               "date_last_used": "0",
+               "guid": "a442365a-d119-4b38-876c-efd611d93571",
+               "id": "98",
+               "meta_info": {
+                  "power_bookmark_meta": ""
+               },
+               "name": "De texto a voz | ElevenLabs",
+               "type": "url",
+               "url": "https://elevenlabs.io/app/speech-synthesis/text-to-speech"
+            } ],
+            "date_added": "13428700967403758",
+            "date_last_used": "0",
+            "date_modified": "13429157736135061",
+            "guid": "844280ff-51b5-4396-ad9b-07f91c09146f",
+            "id": "11",
+            "name": "Imported",
+            "type": "folder"
+         } ],
+         "date_added": "13428700915608654",
+         "date_last_used": "0",
+         "date_modified": "13429157730428623",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Bookmarks bar",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13428700915608654",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other bookmarks",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13428700915608654",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile bookmarks",
+         "type": "folder"
+      }
+   },
+   "version": 1
+}

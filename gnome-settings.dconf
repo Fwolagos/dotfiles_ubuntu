@@ -1,0 +1,528 @@
+[Disks]
+image-dir-uri='file:///home/antony/Downloads'
+
+[Disks/benchmark]
+do-write=true
+num-access-samples=1000
+num-samples=100
+sample-size-mib=10
+
+[Extensions]
+window-height=824
+window-maximized=false
+window-width=1536
+
+[baobab/ui]
+is-maximized=false
+window-size=(960, 600)
+
+[calculator]
+accuracy=9
+angle-units='degrees'
+base=10
+button-mode='basic'
+number-format='automatic'
+show-thousands=false
+show-zeroes=false
+source-currency=''
+source-units='degree'
+target-currency=''
+target-units='radian'
+window-maximized=false
+window-size=(410, 516)
+word-size=64
+
+[control-center]
+last-panel='network'
+window-state=(744, 792, false)
+
+[desktop/app-folders]
+folder-children=['Utilities', 'YaST', 'Pardus', '6b4e559b-a801-42cb-9e56-c55c507fafda', '4f52a398-0d00-4829-8ff7-c81e25c46982', 'da94297e-e428-4273-a488-d733af487d1c', 'c2613aa0-6f76-4337-a62e-0c45c9d1a6ba', '6a91a072-9f5e-414b-9556-2c22060de991', 'dd4b625f-ea1c-4484-9128-0fb4940a1a17', '5c664444-492e-444e-9d57-dee495ac63d5', 'd72f2a84-eb43-4ca4-88e9-8bbbbb359c00', 'afc7ef1d-c53d-4c6d-8cdd-6b4d67d6c486']
+
+[desktop/app-folders/folders/4f52a398-0d00-4829-8ff7-c81e25c46982]
+apps=['vim.desktop', 'vlc.desktop', 'fish.desktop', 'btop.desktop']
+name='Accessories'
+
+[desktop/app-folders/folders/5c664444-492e-444e-9d57-dee495ac63d5]
+apps=['com.blackmagicdesign.rawspeedtest.desktop', 'com.blackmagicdesign.rawplayer.desktop', 'com.blackmagicdesign.resolve-Panels.desktop', 'com.blackmagicdesign.resolve-Installer.desktop', 'com.blackmagicdesign.resolve-CaptureLogs.desktop', 'com.blackmagicdesign.resolve.desktop']
+name='Editor de video'
+translate=false
+
+[desktop/app-folders/folders/6a91a072-9f5e-414b-9556-2c22060de991]
+apps=["No Man's Sky.desktop", 'MONSTER HUNTER RISE.desktop', 'tlauncher.desktop', 'minecraft-launcher.desktop', 'Terraria.desktop', 'steam.desktop', 'Dead Space 2.desktop', 'io.github.benjamimgois.goverlay.desktop', 'discord_discord.desktop', 'net.lutris.Lutris.desktop', 'winetricks.desktop', 'org.rncbc.qsynth.desktop', 'Monster Hunter World.desktop']
+name='Games'
+
+[desktop/app-folders/folders/6b4e559b-a801-42cb-9e56-c55c507fafda]
+apps=['com.mattjakeman.ExtensionManager.desktop', 'org.gnome.Extensions.desktop', 'org.gnome.tweaks.desktop']
+name='Custom'
+translate=false
+
+[desktop/app-folders/folders/Pardus]
+categories=['X-Pardus-Apps']
+name='X-Pardus-Apps.directory'
+translate=true
+
+[desktop/app-folders/folders/Utilities]
+apps=['gnome-abrt.desktop', 'gnome-system-log.desktop', 'nm-connection-editor.desktop', 'org.gnome.baobab.desktop', 'org.gnome.Connections.desktop', 'org.gnome.DejaDup.desktop', 'org.gnome.Dictionary.desktop', 'org.gnome.DiskUtility.desktop', 'org.gnome.Evince.desktop', 'org.gnome.FileRoller.desktop', 'org.gnome.fonts.desktop', 'org.gnome.Loupe.desktop', 'org.gnome.seahorse.Application.desktop', 'org.gnome.Usage.desktop', 'vinagre.desktop', 'gnome-language-selector.desktop', 'gnome-session-properties.desktop', 'display-im6.q16.desktop']
+categories=['X-GNOME-Utilities']
+excluded-apps=['org.gnome.tweaks.desktop']
+name='X-GNOME-Utilities.directory'
+translate=true
+
+[desktop/app-folders/folders/YaST]
+categories=['X-SuSE-YaST']
+name='suse-yast.directory'
+translate=true
+
+[desktop/app-folders/folders/afc7ef1d-c53d-4c6d-8cdd-6b4d67d6c486]
+apps=['com.rtosta.zapzap.desktop', 'telegram-desktop_telegram-desktop.desktop']
+name='Internet'
+
+[desktop/app-folders/folders/c2613aa0-6f76-4337-a62e-0c45c9d1a6ba]
+apps=['yelp.desktop', 'snap-store_snap-store.desktop', 'software-properties-drivers.desktop', 'info.desktop', 'org.gnome.eog.desktop', 'firmware-updater_firmware-updater.desktop', 'software-properties-gtk.desktop', 'update-manager.desktop']
+name='Update'
+translate=false
+
+[desktop/app-folders/folders/d72f2a84-eb43-4ca4-88e9-8bbbbb359c00]
+apps=['org.gnome.Terminal.desktop', 'kitty.desktop']
+name='terminals'
+translate=false
+
+[desktop/app-folders/folders/da94297e-e428-4273-a488-d733af487d1c]
+apps=['libreoffice-writer.desktop', 'libreoffice-math.desktop', 'libreoffice-base.desktop', 'libreoffice-startcenter.desktop', 'libreoffice-calc.desktop', 'libreoffice-impress.desktop', 'libreoffice-draw.desktop']
+name='Office'
+
+[desktop/app-folders/folders/dd4b625f-ea1c-4484-9128-0fb4940a1a17]
+apps=['htop.desktop', 'org.gnome.SystemMonitor.desktop', 'nvtop.desktop', 'org.gnome.PowerStats.desktop']
+name='System'
+
+[desktop/applications/terminal]
+exec='kitty'
+
+[desktop/background]
+color-shading-type='solid'
+picture-options='zoom'
+picture-uri='file:///home/antony/.local/share/backgrounds/2025-12-13-12-22-17-wallpaperflare.com_wallpaper%20(7).jpg'
+picture-uri-dark='file:///home/antony/.local/share/backgrounds/2025-12-13-12-22-17-wallpaperflare.com_wallpaper%20(7).jpg'
+primary-color='#000000000000'
+secondary-color='#000000000000'
+
+[desktop/input-sources]
+mru-sources=[('xkb', 'us'), ('xkb', 'es')]
+sources=[('xkb', 'us'), ('xkb', 'es')]
+xkb-options=@as []
+
+[desktop/interface]
+clock-format='12h'
+clock-show-weekday=true
+color-scheme='prefer-dark'
+cursor-theme='Yaru'
+gtk-theme='Yaru-blue-dark'
+icon-theme='Yaru-blue'
+show-battery-percentage=true
+text-scaling-factor=1.25
+
+[desktop/notifications]
+application-children=['firefox-firefox', 'gnome-power-panel', 'steam-steam', 'whatsapp-app-whatsapp-app', 'steam', 'discord-discord', 'org-gnome-settings', 'org-gnome-nautilus', 'snapd-desktop-integration-snapd-desktop-integration', 'code', 'variety', 'gimp', 'org-gnome-terminal', 'org-gnome-terminal-preferences', 'org-gnome-powerstats', 'software-properties-gtk', 'display-im6-q16', 'org-gnome-font-viewer', 'telegram-desktop-telegram-desktop', 'brave-brave', 'org-gnome-baobab', 'apport-gtk', 'xdg-desktop-portal-gnome', 'org-gnome-eog', 'org-gnome-texteditor', 'kitty', 'virtualboxvm', 'virtualbox']
+
+[desktop/notifications/application/apport-gtk]
+application-id='apport-gtk.desktop'
+
+[desktop/notifications/application/brave-brave]
+application-id='brave_brave.desktop'
+
+[desktop/notifications/application/code]
+application-id='code.desktop'
+
+[desktop/notifications/application/discord-discord]
+application-id='discord_discord.desktop'
+
+[desktop/notifications/application/display-im6-q16]
+application-id='display-im6.q16.desktop'
+
+[desktop/notifications/application/firefox-firefox]
+application-id='firefox_firefox.desktop'
+
+[desktop/notifications/application/gimp]
+application-id='gimp.desktop'
+
+[desktop/notifications/application/gnome-power-panel]
+application-id='gnome-power-panel.desktop'
+
+[desktop/notifications/application/kitty]
+application-id='kitty.desktop'
+
+[desktop/notifications/application/org-gnome-baobab]
+application-id='org.gnome.baobab.desktop'
+
+[desktop/notifications/application/org-gnome-eog]
+application-id='org.gnome.eog.desktop'
+
+[desktop/notifications/application/org-gnome-font-viewer]
+application-id='org.gnome.font-viewer.desktop'
+
+[desktop/notifications/application/org-gnome-nautilus]
+application-id='org.gnome.Nautilus.desktop'
+
+[desktop/notifications/application/org-gnome-powerstats]
+application-id='org.gnome.PowerStats.desktop'
+
+[desktop/notifications/application/org-gnome-settings]
+application-id='org.gnome.Settings.desktop'
+
+[desktop/notifications/application/org-gnome-terminal-preferences]
+application-id='org.gnome.Terminal.Preferences.desktop'
+
+[desktop/notifications/application/org-gnome-terminal]
+application-id='org.gnome.Terminal.desktop'
+
+[desktop/notifications/application/org-gnome-texteditor]
+application-id='org.gnome.TextEditor.desktop'
+
+[desktop/notifications/application/snapd-desktop-integration-snapd-desktop-integration]
+application-id='snapd-desktop-integration_snapd-desktop-integration.desktop'
+
+[desktop/notifications/application/software-properties-gtk]
+application-id='software-properties-gtk.desktop'
+
+[desktop/notifications/application/steam-steam]
+application-id='steam_steam.desktop'
+
+[desktop/notifications/application/steam]
+application-id='steam.desktop'
+
+[desktop/notifications/application/telegram-desktop-telegram-desktop]
+application-id='telegram-desktop_telegram-desktop.desktop'
+
+[desktop/notifications/application/variety]
+application-id='variety.desktop'
+
+[desktop/notifications/application/virtualbox]
+application-id='virtualbox.desktop'
+
+[desktop/notifications/application/virtualboxvm]
+application-id='virtualboxvm.desktop'
+
+[desktop/notifications/application/whatsapp-app-whatsapp-app]
+application-id='whatsapp-app_whatsapp-app.desktop'
+
+[desktop/notifications/application/xdg-desktop-portal-gnome]
+application-id='xdg-desktop-portal-gnome.desktop'
+
+[desktop/peripherals/keyboard]
+numlock-state=true
+
+[desktop/peripherals/touchpad]
+send-events='enabled'
+two-finger-scrolling-enabled=true
+
+[desktop/privacy]
+old-files-age=uint32 30
+recent-files-max-age=-1
+
+[desktop/screensaver]
+color-shading-type='solid'
+picture-options='zoom'
+picture-uri='file:///home/antony/.local/share/backgrounds/2025-12-13-12-22-17-wallpaperflare.com_wallpaper%20(7).jpg'
+primary-color='#000000000000'
+secondary-color='#000000000000'
+
+[desktop/session]
+idle-delay=uint32 0
+
+[desktop/sound]
+allow-volume-above-100-percent=true
+event-sounds=true
+
+[desktop/wm/keybindings]
+close=['<Super>q']
+maximize=['<Super>Up']
+minimize=['<Alt>Down']
+unmaximize=['<Super>Down']
+
+[desktop/wm/preferences]
+focus-mode='sloppy'
+
+[evince/default]
+continuous=true
+dual-page=false
+dual-page-odd-left=true
+enable-spellchecking=true
+fullscreen=false
+inverted-colors=false
+show-sidebar=true
+sidebar-page='thumbnails'
+sidebar-size=148
+sizing-mode='free'
+window-ratio=(1.0179738562091503, 0.75757575757575757)
+zoom=0.91430459515188123
+
+[evolution-data-server]
+migrated=true
+
+[gnome-system-monitor]
+current-tab='resources'
+maximized=true
+show-dependencies=false
+show-whose-processes='user'
+
+[gnome-system-monitor/disktreenew]
+col-6-visible=true
+col-6-width=0
+columns-order=[5]
+sort-col=1
+sort-order=0
+
+[mutter]
+dynamic-workspaces=true
+edge-tiling=true
+experimental-features=['scale-monitor-framebuffer']
+workspaces-only-on-primary=false
+
+[mutter/wayland/keybindings]
+restore-shortcuts=@as []
+
+[nautilus/icon-view]
+default-zoom-level='medium'
+
+[nautilus/preferences]
+default-folder-viewer='icon-view'
+migrated-gtk-settings=true
+search-filter-time-type='last_modified'
+
+[nautilus/window-state]
+initial-size=(1536, 824)
+maximized=false
+
+[nm-applet/eap/0c133a95-0f3b-301f-a3d1-56a284835c7e]
+ignore-ca-cert=false
+ignore-phase2-ca-cert=false
+
+[nm-applet/eap/0c667fbe-7ffa-40a6-82da-bafbd4b67a8d]
+ignore-ca-cert=false
+ignore-phase2-ca-cert=false
+
+[portal/filechooser/code]
+last-folder-path='/home/antony/Downloads'
+
+[portal/filechooser/obsidian]
+last-folder-path='/home/antony/Documents/temp/temporal'
+
+[portal/filechooser/snap.brave]
+last-folder-path='/home/antony/Pictures/Screenshots'
+
+[portal/filechooser/snap.firefox]
+last-folder-path='/home/antony/Documents/Fotos RepagaraHogar/media'
+
+[portal/filechooser/virtualbox]
+last-folder-path='/home/antony/Downloads'
+
+[power-manager]
+info-history-type='charge'
+info-last-device='/org/freedesktop/UPower/devices/line_power_ADP0'
+info-stats-type='discharge-accuracy'
+
+[settings-daemon/plugins/media-keys]
+calculator=['Calculator']
+control-center=['<Super>c']
+custom-keybindings=['/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom0/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom1/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom2/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom3/']
+home=['<Super>e']
+screensaver=['<Super>Escape']
+search=['<Super>s']
+terminal=['<Super>Return']
+www=['<Super>b']
+
+[settings-daemon/plugins/media-keys/custom-keybindings/custom0]
+binding='<Super>w'
+command='zapzap'
+name='whatssap'
+
+[settings-daemon/plugins/media-keys/custom-keybindings/custom1]
+binding='<Super>m'
+command='discord'
+name='discord'
+
+[settings-daemon/plugins/media-keys/custom-keybindings/custom2]
+binding='<Super>v'
+command='code'
+name='vs code'
+
+[settings-daemon/plugins/media-keys/custom-keybindings/custom3]
+binding='<Super>n'
+command='gnome-text-editor'
+name='notepad'
+
+[settings-daemon/plugins/power]
+idle-dim=false
+power-button-action='nothing'
+sleep-inactive-ac-timeout=3600
+sleep-inactive-ac-type='nothing'
+
+[shell]
+app-picker-layout=[{'Utilities': <{'position': <0>}>, 'c2613aa0-6f76-4337-a62e-0c45c9d1a6ba': <{'position': <1>}>, 'dd4b625f-ea1c-4484-9128-0fb4940a1a17': <{'position': <2>}>, 'da94297e-e428-4273-a488-d733af487d1c': <{'position': <3>}>, '6b4e559b-a801-42cb-9e56-c55c507fafda': <{'position': <4>}>, '4f52a398-0d00-4829-8ff7-c81e25c46982': <{'position': <5>}>, '6a91a072-9f5e-414b-9556-2c22060de991': <{'position': <6>}>, 'org.gnome.TextEditor.desktop': <{'position': <7>}>, 'obsidian.desktop': <{'position': <8>}>, 'proton.vpn.app.gtk.desktop': <{'position': <9>}>, 'spotify_spotify.desktop': <{'position': <10>}>, 'gimp.desktop': <{'position': <11>}>, 'com.obsproject.Studio.desktop': <{'position': <12>}>, 'org.gnome.clocks.desktop': <{'position': <13>}>, 'org.gnome.Calculator.desktop': <{'position': <14>}>, 'afc7ef1d-c53d-4c6d-8cdd-6b4d67d6c486': <{'position': <15>}>, 'org.gnome.Settings.desktop': <{'position': <16>}>, 'd72f2a84-eb43-4ca4-88e9-8bbbbb359c00': <{'position': <17>}>, 'firefox_firefox.desktop': <{'position': <18>}>, 'code.desktop': <{'position': <19>}>, 'anydesk.desktop': <{'position': <20>}>}]
+command-history=['r', 'killall gnome-shell']
+disable-user-extensions=false
+disabled-extensions=['apps-menu@gnome-shell-extensions.gcampax.github.com', 'window-list@gnome-shell-extensions.gcampax.github.com', 'workspace-indicator@gnome-shell-extensions.gcampax.github.com', 'windowsNavigator@gnome-shell-extensions.gcampax.github.com', 'tilingshell@ferrarodomenico.com', 'pop-shell@system76.com', 'tiling-assistant@ubuntu.com']
+enabled-extensions=['user-theme@gnome-shell-extensions.gcampax.github.com', 'blur-my-shell@aunetx', 'forge@jmmaranan.com']
+favorite-apps=['brave_brave.desktop', 'org.gnome.Nautilus.desktop']
+last-selected-power-profile='power-saver'
+welcome-dialog-last-shown-version='46.0'
+
+[shell/extensions/blur-my-shell]
+rounded-blur-found=false
+settings-version=2
+
+[shell/extensions/blur-my-shell/appfolder]
+brightness=0.59999999999999998
+sigma=30
+
+[shell/extensions/blur-my-shell/applications]
+pipeline='pipeline_default'
+
+[shell/extensions/blur-my-shell/coverflow-alt-tab]
+pipeline='pipeline_default'
+
+[shell/extensions/blur-my-shell/dash-to-dock]
+blur=false
+brightness=0.5
+override-background=true
+pipeline='pipeline_default_rounded'
+sigma=30
+static-blur=true
+style-dash-to-dock=2
+unblur-in-overview=false
+
+[shell/extensions/blur-my-shell/dash-to-panel]
+blur-original-panel=true
+
+[shell/extensions/blur-my-shell/hidetopbar]
+compatibility=false
+
+[shell/extensions/blur-my-shell/lockscreen]
+pipeline='pipeline_default'
+
+[shell/extensions/blur-my-shell/overview]
+blur=true
+pipeline='pipeline_default'
+
+[shell/extensions/blur-my-shell/panel]
+brightness=0.73999999999999999
+corner-radius=0
+force-light-text=false
+override-background=true
+override-background-dynamically=false
+pipeline='pipeline_default'
+sigma=30
+static-blur=false
+style-panel=0
+
+[shell/extensions/blur-my-shell/screenshot]
+pipeline='pipeline_default'
+
+[shell/extensions/blur-my-shell/window-list]
+brightness=0.59999999999999998
+sigma=30
+
+[shell/extensions/dash-to-dock]
+background-opacity=0.80000000000000004
+dash-max-icon-size=46
+dock-fixed=false
+dock-position='LEFT'
+extend-height=false
+height-fraction=0.90000000000000002
+hot-keys=false
+preferred-monitor=-2
+preferred-monitor-by-connector='eDP-1'
+
+[shell/extensions/ding]
+check-x11wayland=true
+icon-size='large'
+show-home=false
+show-trash=false
+
+[shell/extensions/forge]
+auto-split-enabled=true
+css-last-update=uint32 37
+css-updated='1784408500056'
+focus-border-toggle=true
+move-pointer-focus-enabled=false
+stacked-tiling-mode-enabled=false
+tabbed-tiling-mode-enabled=false
+window-gap-hidden-on-single=true
+window-gap-size-increment=uint32 2
+workspace-skip-tile='7'
+
+[shell/extensions/forge/keybindings]
+con-split-horizontal=@as []
+con-split-layout-toggle=@as []
+con-split-vertical=@as []
+con-stacked-layout-toggle=@as []
+con-tabbed-layout-toggle=@as []
+con-tabbed-showtab-decoration-toggle=@as []
+focus-border-toggle=@as []
+mod-mask-mouse-tile='None'
+prefs-open=@as []
+prefs-tiling-toggle=@as []
+window-focus-down=['<Super>j']
+window-focus-left=['<Super>h']
+window-focus-right=['<Super>l']
+window-focus-up=['<Super>k']
+window-gap-size-decrease=@as []
+window-gap-size-increase=@as []
+window-move-down=['<Shift><Super>j']
+window-move-left=['<Shift><Super>h']
+window-move-right=['<Shift><Super>l']
+window-move-up=['<Shift><Super>k']
+window-resize-bottom-decrease=@as []
+window-resize-bottom-increase=@as []
+window-resize-left-decrease=@as []
+window-resize-left-increase=@as []
+window-resize-right-decrease=@as []
+window-resize-right-increase=@as []
+window-resize-top-decrease=@as []
+window-resize-top-increase=@as []
+window-snap-center=['<Control><Alt>c']
+window-snap-one-third-left=['<Control><Alt>d']
+window-snap-one-third-right=['<Control><Alt>g']
+window-snap-two-third-left=['<Control><Alt>e']
+window-snap-two-third-right=['<Control><Alt>t']
+window-swap-down=['<Control><Super>j']
+window-swap-last-active=@as []
+window-swap-left=@as []
+window-swap-right=@as []
+window-swap-up=@as []
+window-toggle-always-float=@as []
+window-toggle-float=@as []
+workspace-active-tile-toggle=@as []
+
+[shell/extensions/tiling-assistant]
+active-window-hint-color='rgb(211,70,21)'
+last-version-installed=46
+tiling-popup-all-workspace=true
+
+[shell/extensions/tilingshell]
+edge-tiling-mode='default'
+enable-autotiling=true
+last-version-name-installed='17.3'
+layouts-json='[{"id":"Layout 4","tiles":[{"x":0,"y":0,"width":0.67,"height":1,"groups":[1]},{"x":0.67,"y":0,"width":0.33,"height":1,"groups":[1]}]}]'
+overridden-settings='{}'
+selected-layouts=[['Layout 4'], ['Layout 4'], ['Layout 4']]
+show-indicator=true
+window-use-custom-border-color=true
+
+[shell/keybindings]
+focus-active-notification=@as []
+toggle-message-tray=@as []
+toggle-quick-settings=@as []
+
+[shell/world-clocks]
+locations=@av []
+
+[terminal/legacy/profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9]
+background-color='rgb(23,20,33)'
+background-transparency-percent=5
+foreground-color='rgb(208,207,204)'
+use-system-font=false
+use-theme-colors=false
+use-theme-transparency=false
+use-transparent-background=true

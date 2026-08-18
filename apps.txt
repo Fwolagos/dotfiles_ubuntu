@@ -1,0 +1,18 @@
+-fish
+-htop
+-iftop
+-iotop
+-btop
+-vscode
+-brave
+-steam
+-zapzap
+-Telegram
+-obsidian
+-vlc
+-obs estudioa
+-any desk
+-scrpy
+-libreoffice
+-gooverlay
+-Mangohud
