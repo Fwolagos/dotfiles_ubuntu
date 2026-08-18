@@ -17,6 +17,8 @@ sudo apt install mangohud -y && sudo apt install goverlay
 
 sudo snap install brave -y
 
+sudo apt-get install fastfetch
+
 cp Bookmarks ~/snap/brave/666/.config/BraveSoftware/Brave-Browser/Default/
 
 #Instalar extencion para ventanas tipo tiling
@@ -29,3 +31,7 @@ cp -r customScripts ~/
 #Seteo de configuración de fish
 mkdir -p ~/.config/fish
 cp  config.fish ~/.config/fish
+
+#seteo de configuracón de fastfetch
+cp -r fastfetch ~/.config
+
